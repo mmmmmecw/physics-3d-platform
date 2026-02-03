@@ -1,0 +1,99 @@
+{
+  "users": [
+    {
+      "id": "user_1768997919898_ynk5c6j44",
+      "email": "student_1768997919898@physics.local",
+      "password": "temp",
+      "fullName": "علي محمود",
+      "phone": "01024271405",
+      "createdAt": "2026-01-21T12:18:39.898Z",
+      "activatedAt": "2026-01-21T12:18:40.455Z",
+      "unlockedSections": [
+        "electricity"
+      ],
+      "activationCodeUsed": "N%YR6YKIN"
+    },
+    {
+      "id": "user_1768998094185_ptllteryn",
+      "email": "student_1768998094185@physics.local",
+      "password": "temp",
+      "fullName": "محمد مححموددد",
+      "phone": "01024271405",
+      "createdAt": "2026-01-21T12:21:34.185Z",
+      "activatedAt": "2026-02-01T11:00:00.111Z",
+      "unlockedSections": [
+        "electricity",
+        "modern-physics"
+      ],
+      "activationCodeUsed": "WX5CQ2&NZ"
+    },
+    {
+      "id": "user_1768998169634_xalmc741o",
+      "email": "student_1768998169634@physics.local",
+      "password": "temp",
+      "fullName": "محمد محمود",
+      "phone": "01024271405",
+      "createdAt": "2026-01-21T12:22:49.634Z",
+      "activatedAt": "2026-01-21T12:22:49.667Z",
+      "unlockedSections": [
+        "electricity"
+      ],
+      "activationCodeUsed": "CF!YT7@39"
+    },
+    {
+      "id": "user_1768998927763_klpvigsg8",
+      "email": "student_1768998927763@physics.local",
+      "password": "temp",
+      "fullName": "محمد محمود",
+      "phone": "01024271405",
+      "createdAt": "2026-01-21T12:35:27.763Z",
+      "activatedAt": "2026-02-01T10:56:20.866Z",
+      "unlockedSections": [
+        "electricity",
+        "modern-physics"
+      ],
+      "activationCodeUsed": "TS9A#D5#@"
+    },
+    {
+      "id": "user_1769599698020_24blyerqi",
+      "email": "student_1769599698019@physics.local",
+      "password": "temp",
+      "fullName": "mohamed hagag",
+      "phone": "01024271405",
+      "createdAt": "2026-01-28T11:28:18.020Z",
+      "activatedAt": "2026-01-28T11:28:18.443Z",
+      "unlockedSections": [
+        "electricity"
+      ],
+      "activationCodeUsed": "M7S#1OWG3"
+    },
+    {
+      "id": "user_1769963635348_ui52x53pc",
+      "email": "student_1769963635348@physics.local",
+      "password": "temp",
+      "fullName": "mohamed",
+      "phone": "01024271405",
+      "createdAt": "2026-02-01T16:33:55.348Z",
+      "activatedAt": "2026-02-01T16:33:55.717Z",
+      "unlockedSections": [
+        "electricity",
+        "modern-physics"
+      ],
+      "activationCodeUsed": "8@SX4PRR9G"
+    },
+    {
+      "id": "user_1769964472850_3wt7e3ti4",
+      "email": "student_1769964472850@physics.local",
+      "password": "temp",
+      "fullName": "mohamed mahmoud",
+      "phone": "01024271405",
+      "createdAt": "2026-02-01T16:47:52.850Z",
+      "activatedAt": "2026-02-01T16:47:53.209Z",
+      "unlockedSections": [
+        "electricity",
+        "modern-physics"
+      ],
+      "activationCodeUsed": "84@LU@1CXC"
+    }
+  ]
+}
